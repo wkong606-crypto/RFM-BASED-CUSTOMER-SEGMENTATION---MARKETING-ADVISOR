@@ -1,0 +1,19 @@
+{
+  "scope_rows": 1810793,
+  "four_field_duplicates": 69715,
+  "full_eight_duplicates": 11361,
+  "baseline_item_spend": 43125629.76,
+  "four_removed_spend": 1009392.86,
+  "four_removed_rows": 69715,
+  "full_removed_spend": 177131.33000000002,
+  "full_removed_rows": 11361,
+  "rfm_compatible": true,
+  "full_dedup_spend_change_pct": 0.41073331794980894,
+  "four_dedup_spend_change_pct": 2.340586944741232,
+  "dedup_cluster_ARI": 0.9976,
+  "feature_correlation_raw": 0.8906,
+  "feature_correlation_log": 0.9395,
+  "chosen_k": 2,
+  "selected_silhouette": 0.3899,
+  "selected_stability_ARI": 0.9987
+}

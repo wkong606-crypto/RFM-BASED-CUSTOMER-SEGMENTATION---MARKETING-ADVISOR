@@ -1,0 +1,3 @@
+cluster,customers,recency_median,frequency_median,monetary_median,recency_mean,frequency_mean,monetary_mean,total_spend,share_pct,spend_pct,Segment
+1,3074,9.5,187.0,9511.43,16.191,233.246,12571.017,38643304.99,61.162,89.606,Segment 1
+0,1952,53.0,36.0,1733.755,126.449,45.925,2296.273,4482324.77,38.838,10.394,Segment 2
